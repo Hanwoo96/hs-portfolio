@@ -78,6 +78,7 @@
     .window-bar::after { content: ""; flex: none; width: .48rem; height: .48rem; border: 1px solid currentColor; background: var(--orange); box-shadow: 2px 2px var(--edge); }
 
     .feature { scroll-margin-top: 1rem; }
+    .benchmark { margin-top: clamp(1.8rem, 4vw, 3rem); }
     .feature-body { display: grid; grid-template-columns: 1.2fr 1fr; align-items: center; gap: clamp(1.25rem, 4vw, 3rem); padding: clamp(1rem, 3.5vw, 2.25rem); }
     .feature h2 { font-size: clamp(1.5rem, 3.3vw, 2.35rem); letter-spacing: -.055em; line-height: 1.25; margin-bottom: .8rem; }
     .feature p { margin-bottom: .9rem; }
@@ -140,6 +141,23 @@
             <img src="assets/training-calendar.png" width="1040" height="660" alt="연간 업무 캘린더의 월별 선택 화면과 11월 안전업무 예시">
           </a>
           <figcaption><strong>연간 업무 캘린더</strong> · 이미지를 누르면 캘린더가 새 탭에서 열립니다.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="feature window wrap benchmark" aria-labelledby="benchmark-title">
+      <div class="window-bar">안전보건 기획 · 공개자료 분석</div>
+      <div class="feature-body">
+        <div>
+          <h2 id="benchmark-title">원청 안전보건 비교 · 2027 계획 수립 기획</h2>
+          <p>건설 원청 7곳의 안전보건 방침과 협력사 요구사항을 비교해, 공통 방침·현장별 대응표·이행률 지표 등 2027년 안전보건 계획에 반영할 항목을 제안했습니다.</p>
+          <a class="button" href="contractor-safety-dashboard.html" target="_blank" rel="noopener noreferrer">대시보드 열기 <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="preview">
+          <a href="contractor-safety-dashboard.html#dash" target="_blank" rel="noopener noreferrer" aria-label="대시보드의 2027 전략 열기 (새 탭)">
+            <img src="assets/contractor-strategy.png" width="850" height="300" alt="2027 전략 3줄. 현장별 대응표, 평가용 서명본 관리, 이행률 지표 추가" loading="lazy">
+          </a>
+          <figcaption><strong>2027 전략 3줄</strong> · 이미지를 누르면 대시보드의 전략 화면이 열립니다.</figcaption>
         </figure>
       </div>
     </article>
