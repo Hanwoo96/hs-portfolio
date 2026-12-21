@@ -1,0 +1,130 @@
+﻿<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>안전보건계획서 케이스 스터디</title><style>
+:root{--navy:#08123A;--blue:#4D5D89;--gray:#7A84A3;--lt:#DCE2ED;--bg:#EEF1F8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:100%;max-width:1440px;margin:0 auto;font-family:"Malgun Gothic","맑은 고딕",sans-serif;color:var(--navy);background:#fff}
+.tag{font-size:13px;letter-spacing:.18em;color:var(--gray);font-weight:700}
+.top{display:flex;justify-content:space-between;padding:28px 100px;font-size:14px;color:var(--blue)}
+.top b{color:var(--navy)}
+.hero{background:var(--bg);padding:50px 100px 0;display:grid;grid-template-columns:480px 1fr;gap:40px;height:700px;overflow:hidden}
+.hero h1{font-size:48px;line-height:1.28;font-weight:800;letter-spacing:-.02em;margin:16px 0 22px}
+.hero p{font-size:17px;line-height:1.7;color:#56608a}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.chips span{border:1px solid #b8c1d9;background:#fff;padding:7px 14px;font-size:13px;border-radius:30px;color:var(--blue);font-weight:700}
+.btn{text-decoration:none;display:inline-block;margin-top:30px;background:var(--navy);color:#fff;padding:14px 26px;font-weight:800;font-size:15px}
+.stack{position:relative}
+.stack img{position:absolute;width:62%;background:#fff;box-shadow:0 18px 40px rgba(8,18,58,.22);border:1px solid var(--lt)}
+.i0{left:300px;top:-8px;transform:rotate(4deg)}.i1{left:10px;top:40px;transform:rotate(-4deg)}
+.i2{left:240px;top:130px;transform:rotate(2.5deg)}
+.i3{left:120px;top:300px;transform:rotate(-1deg)}
+section{padding:80px 100px}
+h2{font-size:32px;font-weight:800;margin:10px 0 12px;letter-spacing:-.02em}
+.lead{font-size:16px;color:#56608a;margin-bottom:34px;line-height:1.7}
+.row{display:flex;gap:34px;align-items:center;margin-bottom:60px}
+.row.rev{flex-direction:row-reverse}
+.row img{width:55%;border:1px solid var(--lt);box-shadow:0 14px 30px rgba(8,18,58,.14)}
+.row .tx{flex:1}
+.row .tx .no{font-size:54px;font-weight:800;color:var(--lt);line-height:1}
+.row .tx h3{font-size:24px;margin:6px 0 12px}
+.row .tx p{font-size:15px;line-height:1.75;color:#56608a}
+.row .tx ul{margin:14px 0 0 18px;font-size:14px;line-height:1.9;color:var(--blue)}
+.alt{background:var(--bg)}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.strip .c{background:#fff;border:1px solid var(--lt);padding:26px}
+.strip .c h4{font-size:13px;letter-spacing:.15em;color:var(--gray);margin-bottom:14px}
+.sw{display:flex;gap:8px}
+.sw div{flex:1;height:60px;font-size:11px;padding:8px;color:#fff;font-weight:700}
+.type div{margin-top:8px}
+.num{display:flex;gap:30px;align-items:baseline;margin-top:6px}
+.num b{font-size:52px}
+.num span{font-size:14px;color:#56608a}
+.proc{display:flex;gap:0;margin-top:20px}
+.proc div{flex:1;background:var(--navy);color:#fff;padding:22px;font-size:14px;line-height:1.6;position:relative}
+.proc div+div{margin-left:2px;background:var(--blue)}
+.proc div b{display:block;font-size:12px;letter-spacing:.14em;color:#aebbe6;margin-bottom:6px}
+footer{background:var(--navy);color:#aab3cf;padding:44px 100px;display:flex;justify-content:space-between;align-items:center}
+footer .dl{text-decoration:none;background:#fff;color:var(--navy);font-weight:800;padding:14px 26px;font-size:16px}
+.note{font-size:12.5px;color:var(--gray);margin-top:-30px;padding:0 100px 50px}
+@media(max-width:900px){.top,.hero,section,footer,.note{padding-left:22px;padding-right:22px}.hero{grid-template-columns:1fr;height:auto;padding-bottom:30px}.hero h1{font-size:34px}.stack{height:300px;margin-top:10px}.stack img{width:78%}.i0{left:20%;top:-6px}.i1{left:0;top:10px}.i2{left:14%;top:60px}.i3{left:6%;top:130px}.row,.row.rev{flex-direction:column;align-items:stretch}.row img{width:100%}.strip{grid-template-columns:1fr}.proc{flex-direction:column}.proc div+div{margin:2px 0 0}footer{flex-direction:column;gap:20px;align-items:flex-start}h2{font-size:25px}}
+html,body{overflow-x:hidden}.hero>div,.row .tx,.strip .c{min-width:0}.hero{overflow:hidden}
+.row img{cursor:zoom-in;height:auto}.stack img{height:auto}
+#lb{display:none;position:fixed;inset:0;background:rgba(8,18,58,.88);z-index:9;align-items:center;justify-content:center;cursor:zoom-out}
+#lb.on{display:flex}#lb img{max-width:96vw;max-height:94vh;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.pt{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);border-bottom:1px solid #DCE2ED;display:flex;justify-content:space-between;align-items:center;padding:12px 100px}
+.pt .logo{font-weight:800;color:#08123A;font-size:15px}
+.pt .seg{display:flex;background:#EEF1F8;border-radius:40px;padding:4px;gap:4px}
+.pt .seg a{display:flex;flex-direction:column;align-items:center;padding:8px 26px;border-radius:30px;text-decoration:none;color:#4D5D89;font-weight:800;font-size:14.5px;line-height:1.3}
+.pt .seg a small{font-size:11px;font-weight:400;opacity:.85}
+.pt .seg a.on{background:#08123A;color:#fff;box-shadow:0 3px 10px rgba(8,18,58,.25)}
+.pt .seg a:not(.on):hover{background:#fff}
+.pt .seg a:not(.on) b:after{content:" →"}
+.choose{padding:56px 100px 10px}
+.choose .cg{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:14px}
+.cc{display:grid;grid-template-columns:1fr 200px;gap:18px;align-items:center;border:2px solid #DCE2ED;padding:24px;text-decoration:none;color:#08123A;background:#fff;transition:.15s}
+.cc:hover{border-color:#08123A;box-shadow:0 10px 26px rgba(8,18,58,.14);transform:translateY(-2px)}
+.cc.cur{border-color:#08123A;background:#EEF1F8}
+.cc .no{display:inline-block;width:30px;height:30px;border-radius:50%;background:#08123A;color:#fff;text-align:center;line-height:30px;font-weight:800;font-size:14px}
+.cc h3{font-size:24px;margin:10px 0 6px}.cc p{font-size:14px;color:#56608a;line-height:1.6}
+.cc .go{display:inline-block;margin-top:14px;font-weight:800;font-size:14px;color:#08123A;border-bottom:2px solid #08123A;padding-bottom:2px}
+.cc.cur .go{border:0;color:#4D5D89}
+.cc img{width:100%;height:auto;border:1px solid #DCE2ED;background:#fff}
+.mini5{display:flex;flex-direction:column;gap:6px}.mini5 i{font-style:normal;background:#EEF1F8;border-left:4px solid #4D5D89;padding:5px 8px;font-size:11px;font-weight:700;color:#4D5D89}
+.nextc{display:block;margin:30px 100px 60px;padding:34px 40px;background:#fff;border:2px solid #08123A;text-decoration:none;color:#08123A;display:flex;justify-content:space-between;align-items:center}
+.nextc small{font-size:12px;letter-spacing:.16em;color:#7A84A3;font-weight:700}
+.nextc b{display:block;font-size:26px;margin-top:6px}
+.nextc span{font-size:34px;color:#08123A}
+.nextc:hover{background:#08123A;color:#fff}.nextc:hover span,.nextc:hover small{color:#fff}
+@media(max-width:900px){.pt{position:fixed;top:auto;bottom:0;left:0;right:0;padding:8px 10px;border-top:1px solid #DCE2ED;border-bottom:0;justify-content:center}.pt .logo{display:none}.pt .seg{width:100%}.pt .seg a{flex:1;padding:8px 6px;font-size:13.5px}body{padding-bottom:72px}
+ .choose{padding:36px 22px 0}.choose .cg{grid-template-columns:1fr}.cc{grid-template-columns:1fr 120px}.nextc{margin:24px 22px 40px;padding:24px 22px}.nextc b{font-size:20px}}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.js .rv.in{opacity:1;transform:none}
+.stack img{animation:fl 1s ease both}.stack .i0{animation-delay:0s}.stack .i1{animation-delay:.1s}.stack .i2{animation-delay:.22s}.stack .i3{animation-delay:.34s}@keyframes fl{from{opacity:0;transform:translateY(18px)}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.stack img{animation:none}}
+</style></head><body><div style="padding:8px 16px;font:600 13px/1.4 sans-serif"><a href="../index.html" style="color:#4a5a8a;text-decoration:none">← 포트폴리오 홈</a></div>
+<div class="pt"><span class="logo">PORTFOLIO</span><div class="seg"><a class="on" href="index.html"><b>1 결과물</b><small>무엇을 만들었나</small></a><a  href="process.html"><b>2 기획 과정</b><small>어떻게 만들었나</small></a></div></div>
+<div class="hero">
+ <div><div class="tag">CASE STUDY · 건설업 본사 안전팀</div>
+ <h1>보고서 한 권을<br>설계부터 디자인,<br>자동 출력까지</h1>
+ <p>26년 실적을 27년 계획으로 잇는 안전보건계획서 21쪽. 내용 기획과 쪽 디자인, 그리고 PDF를 자동으로 만드는 프로그램까지 직접 만들었습니다.</p>
+ <div class="chips"><span>기획</span><span>레이아웃·디자인</span><span>Word·Excel</span><span>자동화</span><span>중대재해처벌법</span></div>
+</div>
+ <div class="stack"><img class="i0" src="img/p0_policy.png" width="2339" height="1654" alt=""><img class="i1" src="img/p1_kpi.png" width="2339" height="1654" alt=""><img class="i2" src="img/p2_plan.png" width="2339" height="1654" alt=""><img class="i3" src="img/p3_core.png" width="2339" height="1654" alt=""></div>
+</div>
+<section class="choose"><div class="tag">TWO WAYS TO READ · 두 가지로 나눠 볼 수 있어요</div><div class="cg"><a class="cc cur" href="index.html"><div><span class="no">1</span><h3>결과물</h3><p>방침·목표부터 핵심 실행계획까지 4쪽과 디자인 규칙</p><span class="go">지금 보는 중</span></div><img src="img/p2_plan.png" width="2339" height="1654" alt=""></a><a class="cc" href="process.html"><div><span class="no">2</span><h3>기획 과정</h3><p>보고서 안의 기획 사례 3가지</p><span class="go">보러 가기 →</span></div><div class="mini5"><i>1 핵심 실행계획</i><i>2 KPI 엑셀</i><i>3 자동 빌드</i></div></a></div></section><section><div class="tag">01 · PAGE BY PAGE</div><h2>쪽마다 목적이 있는 디자인</h2><p class="lead">정보 양이 많은 표도 한눈에 읽히도록, 쪽마다 읽는 순서를 설계했습니다.</p>
+ <div class="row"><img src="img/p0_policy.png" width="2339" height="1654" loading="lazy" decoding="async" alt="안전보건 방침·목표 쪽 이미지"><div class="tx"><div class="no">01</div><h3>방침 · 목표</h3><p>경영방침 3가지와 목표를 한 장에. 큰 목표 하나, 그 아래 세부 지표 셋으로 위에서 아래로 읽히게 했습니다.</p><ul><li>방침 3개 + 목표 1개 + 지표 3개</li><li>좌측 표지 영역으로 보고서 색 규칙 제시</li></ul></div></div>
+  <div class="row rev"><img src="img/p1_kpi.png" width="2339" height="1654" loading="lazy" decoding="async" alt="안전보건계획서 쪽 이미지"><div class="tx"><div class="no">02</div><h3>KPI 실적 보고</h3><p>목표 대비 실적, 달성률, 판정을 한 표에. 미달 항목은 붉은 판정칸으로 시선을 모읍니다.</p><ul><li>판정 색: 달성 · 미달 · 감소</li><li>하단 주요사항 4줄 요약</li></ul></div></div>
+ <div class="row"><img src="img/p2_plan.png" width="2339" height="1654" loading="lazy" decoding="async" alt="안전보건계획서 쪽 이미지"><div class="tx"><div class="no">03</div><h3>월별 세부업무계획</h3><p>12개월 일정을 화살표 한 줄로 표현. 항목별 담당과 법령 근거, 처벌 조항까지 같은 줄에서 확인합니다.</p><ul><li>점선=상시, 실선 화살표=기간</li><li>법령 근거 칸 병기</li></ul></div></div>
+ <div class="row rev"><img src="img/p3_core.png" width="2339" height="1654" loading="lazy" decoding="async" alt="안전보건계획서 쪽 이미지"><div class="tx"><div class="no">04</div><h3>핵심 실행계획 4쪽</h3><p>대분류 4개를 같은 틀로. 개요 → 법적사항 · 시행시기 · 실시자 → 주요 점검내용 순서로 반복합니다.</p><ul><li>동일 틀 4쪽 반복</li><li>요약은 쪽 제목 아래 한 줄</li></ul></div></div>
+</section>
+<p class="note">※ 실제 보고서 쪽을 사용하되 회사명과 성과·재해 수치는 비식별(흐림) 처리했습니다.</p>
+<section class="alt"><div class="tag">02 · DESIGN SYSTEM</div><h2>보고서 전체를 묶는 규칙</h2>
+ <div class="strip">
+  <div class="c"><h4>COLOR</h4><div class="sw"><div style="background:#08123A">Navy</div><div style="background:#4D5D89">Blue</div><div style="background:#7A84A3">Gray</div><div style="background:#DCE2ED;color:#08123A">Lt</div><div style="background:#EEF1F8;color:#08123A">Bg</div></div></div>
+  <div class="c type"><h4>TYPE · 현대하모니</h4><div style="font-size:26px;font-weight:800">쪽 제목 Bold</div><div style="font-size:16px">본문 · 표 Regular</div><div style="font-size:12px;color:var(--gray)">머리글 · 각주 Small</div></div>
+  <div class="c"><h4>LAYOUT · A4 가로</h4><div class="num"><b>12</b><span>mm 위·좌우</span></div><div class="num"><b>15</b><span>mm 아래</span></div></div>
+ </div></section>
+<a class="nextc" href="process.html"><div><small>NEXT · 2 기획 과정</small><b>이 쪽들은 어떻게 기획했을까요?</b></div><span>→</span></a>
+<footer><div><b style="color:#fff;font-size:20px">같이 일하고 싶은 안전 기획자</b><br><span style="font-size:14px">현장 숫자를 읽고, 문서로 정리하고, 반복 작업은 자동화합니다.</span></div><a class="dl" href="process.html">기획 과정 보기 →</a></footer>
+<div id="lb"><img alt=""></div>
+<script>
+var lb=document.getElementById("lb"),li=lb.querySelector("img");
+document.querySelectorAll(".row img").forEach(function(i){i.addEventListener("click",function(){li.src=i.src;lb.classList.add("on")})});
+lb.addEventListener("click",function(){lb.classList.remove("on")});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")lb.classList.remove("on")});
+</script>
+<script>document.documentElement.classList.add('js');(function(){var q=document.querySelectorAll('.row,.cc,.step,.card,.nextc,.lg,table');q.forEach(function(e){e.classList.add('rv')});if(!('IntersectionObserver' in window)){q.forEach(function(e){e.classList.add('in')});return}var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});q.forEach(function(e){io.observe(e)})})();</script>
+</body></html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

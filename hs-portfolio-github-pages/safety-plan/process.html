@@ -1,0 +1,218 @@
+﻿<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>안전보건계획서 기획 과정 · 사례 3가지</title><style>
+:root{--navy:#08123A;--blue:#4D5D89;--gray:#7A84A3;--lt:#DCE2ED;--bg:#EEF1F8;--red:#B23A32}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{width:100%;max-width:1440px;margin:0 auto;font-family:"Malgun Gothic","맑은 고딕",sans-serif;color:var(--navy);background:#fff}
+.tag{font-size:12px;letter-spacing:.18em;color:var(--gray);font-weight:700}
+.top{display:flex;justify-content:space-between;align-items:center;padding:24px 100px;font-size:14px;color:var(--blue);border-bottom:1px solid var(--lt)}
+.top b{color:var(--navy)}
+.top .tabs a{margin-left:22px;padding-bottom:6px;color:var(--blue);text-decoration:none}
+.top .tabs a.on{border-bottom:3px solid var(--navy);color:var(--navy);font-weight:800}
+.hero{background:var(--bg);padding:60px 100px;display:grid;grid-template-columns:1fr 560px;gap:50px;align-items:center}
+.hero>*{min-width:0}
+.hero h1{font-size:46px;line-height:1.3;font-weight:800;margin:12px 0 16px;letter-spacing:-.02em}
+.hero p{font-size:16px;color:#56608a;line-height:1.75}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.chips span{border:1px solid #b8c1d9;background:#fff;padding:6px 13px;border-radius:20px;font-size:12px;color:var(--blue);font-weight:700}
+.hero img{width:100%;height:auto;background:#fff;border:1px solid var(--lt);box-shadow:0 14px 34px rgba(8,18,58,.2)}
+.prog{display:flex;gap:6px;margin-top:26px;max-width:520px}
+.prog div{flex:1;height:6px;background:var(--navy)}
+.progl{display:flex;gap:6px;font-size:11px;color:var(--blue);margin-top:6px;max-width:520px}.progl span{flex:1}
+section{padding:72px 100px}section.alt{background:var(--bg)}
+h2{font-size:32px;font-weight:800;margin:8px 0 10px;letter-spacing:-.02em}
+.lead{font-size:15px;color:#56608a;line-height:1.7;margin-bottom:36px}
+.steps{position:relative;padding-left:90px}
+.steps:before{content:"";position:absolute;left:34px;top:10px;bottom:10px;width:3px;background:var(--lt)}
+.step{display:grid;grid-template-columns:1fr 600px;gap:40px;align-items:center;margin-bottom:56px;position:relative}
+.step>*{min-width:0}
+.step .n{position:absolute;left:-90px;top:0;width:70px;height:70px;border-radius:50%;background:var(--navy);color:#fff;font-size:26px;font-weight:800;display:flex;align-items:center;justify-content:center;border:6px solid #fff}
+.step .q{font-size:12px;color:var(--gray);letter-spacing:.14em;font-weight:700;margin-bottom:6px}
+.step h3{font-size:25px;margin-bottom:10px}
+.step p{font-size:14.5px;line-height:1.8;color:#56608a}
+.judge{margin-top:14px;border-left:4px solid var(--blue);background:var(--bg);padding:11px 15px;font-size:13.5px;line-height:1.65}
+.judge b{color:var(--blue);margin-right:6px}
+.vis{background:#fff;border:1px solid var(--lt);padding:22px;min-height:230px}
+/* step1 */
+.qs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.qs div{background:var(--bg);padding:14px 10px;font-size:13px;font-weight:700;text-align:center;line-height:1.5}
+.qs span{display:block;font-size:11px;color:var(--blue);margin-top:6px;font-weight:700}
+.goal{margin-top:16px;background:var(--navy);color:#fff;padding:16px 18px;font-size:14px;line-height:1.6}
+/* step2 */
+.flow2{display:grid;grid-template-columns:90px 22px 1fr 22px 1fr;gap:6px;align-items:center}
+.docs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.docs i{display:block;height:34px;background:var(--lt);border-top:4px solid var(--blue)}
+.cats span{display:inline-block;margin:2px;padding:4px 8px;background:var(--bg);font-size:11px;font-weight:700;color:var(--blue)}
+.bars div{height:14px;background:var(--blue);margin:5px 0}
+.arr{color:var(--gray);text-align:center}
+.cap2{font-size:11px;color:var(--gray);margin-top:12px}
+/* step3 wire */
+.w{border:2px solid var(--blue);padding:8px;font-size:11px;font-weight:700;color:var(--blue)}
+.w .bar{background:var(--lt);padding:7px 9px;margin-bottom:6px}
+.w .cols{display:grid;grid-template-columns:1.2fr 1fr .7fr;gap:6px;margin-bottom:6px}
+.w .cols div{border:1px dashed var(--gray);padding:6px;height:62px;text-align:center}
+.w .tbl{border:1px dashed var(--gray);padding:6px;text-align:center;height:70px}
+.w .ttl{font-size:13px;color:var(--navy);margin-bottom:6px}
+/* step4 */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cmp .c{border:1px solid var(--lt);padding:10px}
+.cmp .c.ok{border:2px solid var(--navy)}
+.cmp h5{font-size:12px;margin-bottom:8px;display:flex;justify-content:space-between}
+.badge{background:var(--navy);color:#fff;padding:2px 8px;font-size:10px}
+.mini{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px}.mini div{height:42px;background:var(--bg);border:1px solid var(--lt);font-size:10px;text-align:center;padding-top:14px;color:var(--blue);font-weight:700}
+.mini .x{background:#FBEAE8;color:var(--red);border-color:#F0C6C2;text-decoration:line-through}
+.mini .w2{grid-column:span 3;height:30px;padding-top:8px}
+/* step5 */
+.ver table{width:100%;border-collapse:collapse;font-size:13px}
+.ver th{background:var(--lt);padding:9px 10px;text-align:left}.ver td{padding:10px;border-bottom:1px solid var(--lt)}
+.ver .old{color:var(--red);text-decoration:line-through}.ver .new{font-weight:800}
+.chk{margin-top:12px;font-size:12.5px;line-height:1.9;color:var(--blue)}
+/* log & cases */
+table.log{width:100%;border-collapse:collapse;background:#fff;font-size:14px}
+table.log th{background:var(--lt);text-align:left;padding:13px 16px}table.log td{padding:14px 16px;border-bottom:1px solid var(--lt)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.card{background:#fff;border:1px solid var(--lt);padding:28px}.card h3{font-size:21px;margin-bottom:10px}.card p{font-size:14px;color:#56608a;line-height:1.75}
+.ba{display:grid;grid-template-columns:1fr 36px 1fr;align-items:center;gap:6px;margin-top:18px;text-align:center}
+.ba div.b{background:var(--bg);padding:26px 8px;font-weight:800}.ba div.a{background:var(--navy);color:#fff;padding:26px 8px;font-weight:800}
+.ba small{display:block;font-weight:400;margin-top:6px;font-size:12px;opacity:.8}
+.pipe{display:flex;gap:6px;margin-top:18px}.pipe div{flex:1;background:var(--blue);color:#fff;padding:18px 6px;text-align:center;font-size:12.5px;font-weight:700}.pipe div:first-child{background:var(--navy)}
+.nav2{display:flex;justify-content:space-between;padding:0 100px 60px}
+.nav2 a{border:1px solid var(--lt);padding:14px 22px;font-weight:800;font-size:14px;color:var(--navy);text-decoration:none}
+footer{background:var(--navy);color:#aab3cf;padding:44px 100px;display:flex;justify-content:space-between;align-items:center}
+footer a.dl{background:#fff;color:var(--navy);font-weight:800;padding:14px 26px;text-decoration:none}
+.note{font-size:12.5px;color:var(--gray);padding:0 100px 40px}
+@media(max-width:900px){.top,.hero,section,footer,.nav2,.note{padding-left:22px;padding-right:22px}
+ .hero{grid-template-columns:1fr}.hero h1{font-size:32px}
+ .steps{padding-left:0}.steps:before{display:none}.step{grid-template-columns:1fr}.step .n{position:static;margin-bottom:12px;width:52px;height:52px;font-size:20px;border:0}
+ .two{grid-template-columns:1fr}.top{flex-direction:column;align-items:flex-start;gap:12px}.top .tabs a{margin:0 18px 0 0}
+ .flow2{grid-template-columns:1fr}.arr{transform:rotate(90deg)}h2{font-size:25px}
+ footer{flex-direction:column;gap:18px;align-items:flex-start}}
+.pt{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);border-bottom:1px solid #DCE2ED;display:flex;justify-content:space-between;align-items:center;padding:12px 100px}
+.pt .logo{font-weight:800;color:#08123A;font-size:15px}
+.pt .seg{display:flex;background:#EEF1F8;border-radius:40px;padding:4px;gap:4px}
+.pt .seg a{display:flex;flex-direction:column;align-items:center;padding:8px 26px;border-radius:30px;text-decoration:none;color:#4D5D89;font-weight:800;font-size:14.5px;line-height:1.3}
+.pt .seg a small{font-size:11px;font-weight:400;opacity:.85}
+.pt .seg a.on{background:#08123A;color:#fff;box-shadow:0 3px 10px rgba(8,18,58,.25)}
+.pt .seg a:not(.on):hover{background:#fff}
+.pt .seg a:not(.on) b:after{content:" →"}
+.choose{padding:56px 100px 10px}
+.choose .cg{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:14px}
+.cc{display:grid;grid-template-columns:1fr 200px;gap:18px;align-items:center;border:2px solid #DCE2ED;padding:24px;text-decoration:none;color:#08123A;background:#fff;transition:.15s}
+.cc:hover{border-color:#08123A;box-shadow:0 10px 26px rgba(8,18,58,.14);transform:translateY(-2px)}
+.cc.cur{border-color:#08123A;background:#EEF1F8}
+.cc .no{display:inline-block;width:30px;height:30px;border-radius:50%;background:#08123A;color:#fff;text-align:center;line-height:30px;font-weight:800;font-size:14px}
+.cc h3{font-size:24px;margin:10px 0 6px}.cc p{font-size:14px;color:#56608a;line-height:1.6}
+.cc .go{display:inline-block;margin-top:14px;font-weight:800;font-size:14px;color:#08123A;border-bottom:2px solid #08123A;padding-bottom:2px}
+.cc.cur .go{border:0;color:#4D5D89}
+.cc img{width:100%;height:auto;border:1px solid #DCE2ED;background:#fff}
+.mini5{display:flex;flex-direction:column;gap:6px}.mini5 i{font-style:normal;background:#EEF1F8;border-left:4px solid #4D5D89;padding:5px 8px;font-size:11px;font-weight:700;color:#4D5D89}
+.nextc{display:block;margin:30px 100px 60px;padding:34px 40px;background:#fff;border:2px solid #08123A;text-decoration:none;color:#08123A;display:flex;justify-content:space-between;align-items:center}
+.nextc small{font-size:12px;letter-spacing:.16em;color:#7A84A3;font-weight:700}
+.nextc b{display:block;font-size:26px;margin-top:6px}
+.nextc span{font-size:34px;color:#08123A}
+.nextc:hover{background:#08123A;color:#fff}.nextc:hover span,.nextc:hover small{color:#fff}
+@media(max-width:900px){.pt{position:fixed;top:auto;bottom:0;left:0;right:0;padding:8px 10px;border-top:1px solid #DCE2ED;border-bottom:0;justify-content:center}.pt .logo{display:none}.pt .seg{width:100%}.pt .seg a{flex:1;padding:8px 6px;font-size:13.5px}body{padding-bottom:72px}
+ .choose{padding:36px 22px 0}.choose .cg{grid-template-columns:1fr}.cc{grid-template-columns:1fr 120px}.nextc{margin:24px 22px 40px;padding:24px 22px}.nextc b{font-size:20px}}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.js .rv.in{opacity:1;transform:none}
+.stack img{animation:fl 1s ease both}.stack .i2{animation-delay:.12s}.stack .i3{animation-delay:.24s}@keyframes fl{from{opacity:0;transform:translateY(18px)}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.stack img{animation:none}}
+.hg{display:grid;grid-template-columns:1fr 1fr;gap:12px}.hg img{width:100%;height:auto;background:#fff;border:1px solid var(--lt);box-shadow:0 8px 20px rgba(8,18,58,.15)}
+.cases{padding:56px 100px}
+.ctabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:30px;border-bottom:2px solid #DCE2ED}
+.ctabs button{font:inherit;cursor:pointer;border:0;background:none;padding:12px 18px;color:#4D5D89;font-weight:800;font-size:15px;border-bottom:4px solid transparent;margin-bottom:-2px;text-align:left}
+.ctabs button small{display:block;font-weight:400;font-size:11.5px;opacity:.85}
+.ctabs button.on{color:#08123A;border-bottom-color:#08123A}.ctabs button:hover{background:#EEF1F8}
+.js .cp{display:none}.js .cp.on{display:block;animation:fl .5s ease both}
+.cp{margin-bottom:40px}
+.ct{font-size:28px;margin-bottom:8px}.st{display:inline-block;vertical-align:middle;margin-left:10px;background:#08123A;color:#fff;font-size:12px;padding:4px 10px;letter-spacing:.06em}
+.flow3{display:grid;grid-template-columns:1fr 30px 1.2fr 30px 1fr;gap:6px;align-items:stretch;margin:6px 0 24px}
+.fc{background:#fff;border:1px solid #DCE2ED;padding:22px}.fc.hi{border:2px solid #08123A;background:#EEF1F8}
+.fc small{font-size:11.5px;letter-spacing:.14em;color:#7A84A3;font-weight:700}.fc p{font-size:14.5px;line-height:1.75;margin-top:8px;color:#2d3558}
+.flow3 .ar{align-self:center;text-align:center;color:#4D5D89;font-size:22px}
+.vis2{background:#fff;border:1px solid #DCE2ED;padding:26px}
+.tg{margin-top:16px}.tg span{display:inline-block;margin:0 8px 8px 0;padding:6px 14px;border:1px solid #4D5D89;border-radius:30px;font-size:13px;color:#4D5D89;font-weight:700}
+.cmp3{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:12px;margin-bottom:18px}.cmp3 .o{border:1px solid #DCE2ED;background:#EEF1F8;padding:22px 14px;text-align:center;font-size:14px;color:#4D5D89}.cmp3 .o b{display:block;font-size:16px;color:#08123A;margin-bottom:6px}.cmp3 .ok{border:2px solid #08123A;background:#fff}.cmp3 .ok span{display:block;font-size:12px;margin-top:6px}
+.mt{width:100%;border-collapse:collapse;font-size:14px}.mt th{background:#DCE2ED;padding:8px 12px;text-align:left}.mt td{padding:10px 12px;border-bottom:1px solid #DCE2ED}.mt .old{color:#B23A32;text-decoration:line-through}.mt .new{font-weight:800;color:#08123A}
+.nums{display:flex;gap:6px;margin:16px 0 4px;flex-wrap:wrap}.nums span{background:#EEF1F8;border:1px solid #DCE2ED;padding:6px 12px;font-weight:800;color:#4D5D89;font-size:13px}
+.alt2{background:#EEF1F8;padding:34px;margin-top:20px}.alt2 h2{font-size:24px}
+@media(max-width:900px){.hg{margin-top:10px}.cases{padding:36px 22px}.ctabs{flex-wrap:nowrap;overflow-x:auto}.ctabs button{white-space:nowrap}.flow3{grid-template-columns:1fr}.flow3 .ar{transform:rotate(90deg)}.cmp3{grid-template-columns:1fr}.alt2{padding:20px}}
+@media(prefers-reduced-motion:reduce){.js .cp.on{animation:none}}
+.stp6{grid-template-columns:repeat(3,1fr)!important}.stp4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:22px}.sp{background:#fff;border:1px solid #DCE2ED;padding:20px;position:relative}.sp .sn{display:inline-block;width:34px;height:34px;border-radius:50%;background:#08123A;color:#fff;text-align:center;line-height:34px;font-weight:800;margin-bottom:8px}.sp small{display:block;font-size:11.5px;letter-spacing:.12em;color:#7A84A3;font-weight:700}.sp h4{font-size:17px;margin:4px 0 8px}.sp p{font-size:13.5px;line-height:1.75;color:#2d3558}.sp b{color:#4D5D89}
+.map{display:grid;grid-template-columns:1fr 90px 1fr;gap:12px;align-items:center}.map .ml,.map .mr{display:flex;flex-direction:column;gap:6px}.map b{font-size:13px;color:#08123A;margin-bottom:4px}.map span{background:#EEF1F8;border-left:4px solid #4D5D89;padding:7px 10px;font-size:13px;font-weight:700;color:#4D5D89}.map .mr span{background:#08123A;color:#fff;border-left-color:#7A84A3}.map .mm{text-align:center;color:#4D5D89;font-weight:800;font-size:13px}
+@media(max-width:900px){.stp4,.stp6{grid-template-columns:1fr!important}.map{grid-template-columns:1fr}.map .mm{padding:4px}}
+</style></head><body><div style="padding:8px 16px;font:600 13px/1.4 sans-serif"><a href="../index.html" style="color:#4a5a8a;text-decoration:none">← 포트폴리오 홈</a></div>
+<div class="pt"><span class="logo">PORTFOLIO</span><div class="seg"><a  href="index.html"><b>1 결과물</b><small>무엇을 만들었나</small></a><a class="on" href="process.html"><b>2 기획 과정</b><small>어떻게 만들었나</small></a></div></div>
+
+<div class="hero">
+ <div><div class="tag">2 · HOW IT WAS MADE · 사례 3가지</div>
+ <h1>쪽마다 다른 문제,<br>그래서 다른 기획</h1>
+ <p>한 가지 방법을 반복한 것이 아니라, 쪽의 성격에 따라 구성 설계, 조사·정리, 자동화로 접근을 달리했습니다.</p>
+ <div class="chips"><span>구성 설계</span><span>정보 정리</span><span>자동화</span></div></div>
+ <div class="hg"><img src="img/p0_policy.png" width="2339" height="1654" alt=""><img src="img/p1_kpi.png" width="2339" height="1654" alt=""><img src="img/p2_plan.png" width="2339" height="1654" alt=""><img src="img/p3_core.png" width="2339" height="1654" alt=""></div>
+</div>
+
+<section class="choose"><div class="tag">TWO WAYS TO READ · 두 가지로 나눠 볼 수 있어요</div><div class="cg"><a class="cc" href="index.html"><div><span class="no">1</span><h3>결과물</h3><p>방침·목표부터 핵심 실행계획까지 4쪽과 디자인 규칙</p><span class="go">보러 가기 →</span></div><img src="img/p2_plan.png" width="2339" height="1654" alt=""></a><a class="cc cur" href="process.html"><div><span class="no">2</span><h3>기획 과정</h3><p>보고서 안의 기획 사례 3가지</p><span class="go">지금 보는 중</span></div><div class="mini5"><i>1 핵심 실행계획</i><i>2 KPI 엑셀</i><i>3 자동 빌드</i></div></a></div></section><section class="cases"><div class="tag">CASES · 사례별 기획 과정</div><h2>보고서 안의 3가지 기획 사례</h2><p class="lead">사례마다 문제, 접근과 판단, 결과로 정리했습니다. 탭을 눌러 바꿔 보세요.</p>
+<div class="ctabs" role="tablist"><button class="on" data-c="c1">1 핵심 실행계획<small>구성 설계</small></button><button data-c="c2">2 KPI 엑셀<small>조사·정리</small></button><button data-c="c5">3 자동 빌드<small>자동화</small></button></div>
+<div class="cp on" id="c1"><h3 class="ct">핵심 실행계획 4쪽 <span class="st">구성 설계</span></h3><p class="lead">자료가 쌓여 있던 상태에서 읽는 사람이 한 번에 이해하는 한 쪽이 되기까지, 5단계로 정리했습니다.</p>
+<div class="steps">
+
+ <div class="step"><div class="n">1</div><div><div class="q">GOAL</div><h3>목적 정의</h3><p>이 쪽을 읽는 사람이 알아야 할 것을 한 줄로 정합니다. 누가, 언제, 어떤 법 근거로 점검하는가.</p><div class="judge"><b>판단</b>조문을 길게 쓰기보다 "시행시기·실시자"가 한눈에 보이게 하는 쪽이 읽는 사람에게 더 유용하다.</div></div>
+  <div class="vis"><div class="qs"><div>누가 하나요?<span>→ 실시자</span></div><div>언제 하나요?<span>→ 시행시기</span></div><div>근거가 뭔가요?<span>→ 법적사항</span></div></div><div class="goal">이 쪽 하나로 "누가·언제·무슨 근거로 점검하는지"를 답한다</div></div></div>
+
+ <div class="step"><div class="n">2</div><div><div class="q">DATA</div><h3>자료 수집 · 분류</h3><p>사내 점검보고서와 교육 내용을 모아 유형별로 분류하고, 주요 점검내용을 채울 근거로 삼습니다.</p><div class="judge"><b>판단</b>실제 점검에서 반복해 확인한 내용을 중심으로 "주요 점검내용"을 채운다.</div></div>
+  <div class="vis"><div class="flow2"><div class="docs"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="arr">→</div><div class="cats"><span>화기</span><span>고소</span><span>정리정돈</span><span>사다리</span><span>접지</span><span>보호구</span><span>계절</span></div><div class="arr">→</div><div class="bars"><div style="width:100%"></div><div style="width:90%"></div><div style="width:85%"></div><div style="width:80%"></div><div style="width:75%"></div><div style="width:55%"></div></div></div><div class="cap2">점검보고서 묶음 → 유형 분류 → 주요 점검내용 (수치 비공개)</div></div></div>
+
+ <div class="step"><div class="n">3</div><div><div class="q">STRUCTURE</div><h3>구성안 (와이어프레임)</h3><p>개요, 법적사항, 시행시기, 실시자, 주요 점검내용으로 칸을 나눠 대분류 4쪽에 같은 틀을 반복합니다.</p><div class="judge"><b>판단</b>쪽마다 틀이 같아야 읽는 사람이 위치를 잃지 않는다. 개요는 쪽 제목 아래 한 줄로 압축했다.</div></div>
+  <div class="vis"><div class="w"><div class="ttl">대분류 제목 + 부제</div><div class="bar">개요 · 핵심 한 줄</div><div class="cols"><div>법적사항</div><div>시행시기</div><div>실시자</div></div><div class="tbl">주요 점검내용 (표 없는 점선 나열)</div></div></div></div>
+
+ <div class="step"><div class="n">4</div><div><div class="q">DECISION</div><h3>시안 비교와 결정</h3><p>여러 차례 시안을 만들어 칸 수와 배치를 비교했고, 읽기 쉬운 쪽으로 좁혀 확정했습니다.</p><div class="judge"><b>판단</b>정보 칸을 6개에서 5개로 줄여 핵심만 남기고, 개요는 별도 칸이 아니라 제목 아래 한 줄로 올렸다.</div></div>
+  <div class="vis"><div class="cmp"><div class="c"><h5>초기안 · 6칸</h5><div class="mini"><div class="w2">개요</div><div>법적사항</div><div>시행시기</div><div>실시자</div><div class="x w2">전년 실적 → 보완 (삭제)</div></div></div><div class="c ok"><h5>확정안 · 5칸 <span class="badge">채택</span></h5><div class="mini"><div class="w2">개요 (제목 아래 한 줄)</div><div>법적사항</div><div>시행시기</div><div>실시자</div><div class="w2">주요 점검내용</div></div></div></div></div></div>
+
+ <div class="step"><div class="n">5</div><div><div class="q">VERIFY</div><h3>제작 · 검증</h3><p>조문은 법제처 원문으로 대조하고, 개정 시행일까지 확인합니다. 여백 기준과 목차 쪽수도 검증합니다.</p><div class="judge"><b>판단</b>사내 서식의 조항 표기가 법령과 달라 원문 기준으로 바로잡았다. 근거가 확인되지 않은 인용은 쓰지 않는다.</div></div>
+  <div class="vis ver"><table><tr><th>점검 항목</th><th>대조 전 → 후</th></tr><tr><td>시행령 조항 단위</td><td><span class="old">제4조 제3항</span> → <span class="new">제4조 제3호</span></td></tr><tr><td>작업중지 조항</td><td><span class="new">개정(2027.4.28 시행)</span> 반영</td></tr></table><div class="chk">☑ 법제처 원문 대조 &nbsp; ☑ 개정 시행일 확인<br>☑ 여백 12/15mm 적용 &nbsp; ☑ 목차 쪽수 자동 검증</div></div></div>
+</div>
+<div class="alt2"><div class="tag">DECISION LOG</div><h2>결정 기록</h2><p class="lead">시안을 여러 차례 비교하면서 의견을 반영해 정한 것들입니다.</p>
+<table class="log"><tr><th>결정 사항</th><th>검토한 안</th><th>결정</th><th>근거</th></tr>
+<tr><td>법적사항 위치</td><td>아래로 따로 빼기 / 윗줄에 함께</td><td><b>윗줄 3칸(법적사항·시행시기·실시자)</b></td><td>검토 의견 반영, 세 칸의 비율을 맞춤</td></tr>
+<tr><td>개요 위치</td><td>여러 위치로 재배치</td><td><b>제목 아래 한 줄</b></td><td>배치가 어색해 여러 안을 다시 비교</td></tr>
+<tr><td>박스 처리</td><td>색 박스 / 테두리</td><td><b>테두리 안에서 완성도 개선</b></td><td>검토 의견(테두리)를 지키되, 그 안에서 개선안 4개를 비교</td></tr>
+<tr><td>박스 간격</td><td>붙이기·겹치기 / 띄우기</td><td><b>띄우기</b></td><td>시안으로 비교한 뒤 붙이는 안은 기각</td></tr>
+<tr><td>쪽 하단 빈 공간</td><td>그대로 / 보완</td><td><b>보완 적용</b></td><td>일부 쪽의 아래가 비어 보여 개선안을 반영</td></tr></table></div></div>
+<div class="cp" id="c2"><h3 class="ct">KPI 실적 엑셀 <span class="st">조사·정리</span></h3><p class="lead">숫자를 "찾는 일"부터 "보고서에 넣는 일"까지, 기준을 먼저 정하고 애매한 건은 숨기지 않고 보고하며 만들었습니다.</p>
+<div class="stp4 stp6">
+ <div class="sp"><span class="sn">1</span><small>목적·범위</small><h4>무엇을 조사할까</h4><p>경영 목표로 잡은 KPI 4가지 중, 폴더의 서류로 확인할 수 있는 것부터 시작했습니다. 재해율은 경영팀 자료를 받은 뒤로 미뤘습니다.</p></div>
+ <div class="sp"><span class="sn">2</span><small>집계 기준</small><h4>"1회"의 정의</h4><p>같은 날·같은 현장·같은 점검자를 1회로, 점검보고서를 기준으로 했습니다. 사진·서명 사본은 제외하고, 계획 횟수는 빼고 건수만 센 뒤 기준일까지 잠정 실적으로 두었습니다. <b>원칙</b> 원본은 읽기만.</p></div>
+ <div class="sp"><span class="sn">3</span><small>재검토</small><h4>애매한 건은 보고</h4><p>엄격하게 다시 검토해, 형식이 다른 기록·일정이 연기된 계획서·결재 진행 중인 건을 하나씩 보고했습니다. <b>판단</b> 최종 판정은 담당자가, 근거는 메모로 남김.</p></div>
+ <div class="sp"><span class="sn">4</span><small>기준 인원</small><h4>누구를 기준으로</h4><p>교육 이수율의 대상이 현장 인원까지 포함되는지 과거 자료와 경영방침 목표를 보고 확인해, 본사 직원 기준으로 정했습니다. 반기 중 재직자만 대상으로 퇴사·입사자를 정리했습니다.</p></div>
+ <div class="sp"><span class="sn">5</span><small>근거 시트</small><h4>실적표 옆에 근거</h4><p>실적표 한 장 옆에 항목별 근거 시트를 붙이고, 실적표에서 근거로 바로 이동하게 했습니다. 재해율은 산식이 일반 방식과 달라서 짚어 보고했고, 보고서 기준대로 쓰기로 정했습니다.</p></div>
+ <div class="sp"><span class="sn">6</span><small>보고서용 정리</small><h4>내부용과 분리</h4><p>보고서에는 언제·어디서·누가·무엇으로 확인했는지만 남겼습니다. 파일명·폴더 링크·내부 메모·재해자 정보는 빼고, 항목·근거·산정 기준·실적을 한 줄로 보이는 인덱스를 두었습니다.</p></div>
+</div>
+<div class="vis2"><b style="display:block;margin-bottom:12px;color:#08123A">이어서 · 보고서 쪽으로 옮기기</b><p style="font-size:14px;line-height:1.8;color:#2d3558;margin-bottom:14px">시트별로 출력하니 여백이 맞지 않고 빈 구간이 많았습니다. 위·좌우 12mm, 아래 15mm 기준을 정하고, 실제 데이터를 넣은 시안을 먼저 확인받은 뒤 보고용 시트 4개를 새로 만들어 근거 시트와 수식으로 연결했습니다.</p>
+<div class="map"><div class="ml"><b>근거 시트 6개 (입력·집계)</b><span>대표 점검</span><span>임원 점검(2)</span><span>안전관리팀 점검</span><span>교육</span><span>재해율</span></div><div class="mm">수식<br>연결 →</div><div class="mr"><b>보고용 시트 4개 (인쇄)</b><span>보고1 경영진 점검</span><span>보고2 안전관리팀</span><span>보고3 교육 이수</span><span>보고4 재해율</span></div></div>
+<div class="ba" style="margin-top:20px"><div class="b">21쪽<small>재구성 전 (당시 보고서 전체)</small></div><div style="text-align:center;color:var(--blue)">→</div><div class="a">16쪽<small>재구성 후 (당시 전체, −5쪽)</small></div></div></div>
+<div class="tg"><span>기준 설정</span><span>자료 조사·검증</span><span>Excel 수식</span><span>보고서 편집</span></div></div>
+<div class="cp" id="c5"><h3 class="ct">자동 빌드 프로그램 <span class="st">자동화</span></h3><p class="lead">원본 파일이 여러 개인 보고서를 고칠 때마다 손으로 합치던 일을 한 번 실행으로 바꿨습니다.</p>
+<div class="flow3"><div class="fc"><small>PROBLEM · 문제</small><p>Word와 Excel 원본이 여러 개라, 한 곳을 고칠 때마다 PDF 병합, 쪽번호, 목차 쪽수를 손으로 맞춰야 했습니다.</p></div><div class="ar">→</div><div class="fc hi"><small>APPROACH · 접근과 판단</small><p>파일 번호 규칙으로 순서를 정하고, 변환부터 쪽번호, 책갈피, 목차 쪽수 검증까지 한 번 실행으로 묶었습니다.</p></div><div class="ar">→</div><div class="fc"><small>RESULT · 결과</small><p>수정 후 실행 한 번으로 최종 PDF가 나오고, 목차 쪽수가 어긋나면 경고로 알려줍니다.</p></div></div>
+<div class="vis2"><div class="pipe"><div>원본 Word·Excel</div><div>PDF 변환</div><div>병합·쪽번호</div><div>책갈피·목차 검증</div></div><div class="nums"><span>00</span><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span><span>08</span></div><div class="chk"><b>실제 사례</b> 세부업무계획과 핵심 실행계획의 순서를 바꿀 때, 문서 내용은 그대로 두고 프로그램의 번호표만 고친 뒤 다시 실행했습니다. 목차 쪽수 검증으로 바뀐 쪽번호를 확인했습니다.</div></div><div class="tg"><span>업무 자동화</span><span>PowerShell·Python</span><span>검증 체계</span></div></div>
+</section>
+
+<div class="note">※ 회사명과 성과·재해 수치는 비식별 처리했고, 분류 화면의 수치는 형태만 보여줍니다.</div>
+<a class="nextc" href="index.html"><div><small>BACK · 1 결과물</small><b>완성된 쪽을 다시 보고 싶다면</b></div><span>←</span></a>
+<footer><div><b style="color:#fff;font-size:20px">판단 과정까지 보여드리는 기획자</b></div><a class="dl" href="index.html">← 결과물 보기</a></footer>
+<script>document.documentElement.classList.add('js');(function(){var q=document.querySelectorAll('.row,.cc,.step,.card,.nextc,.lg,table');q.forEach(function(e){e.classList.add('rv')});if(!('IntersectionObserver' in window)){q.forEach(function(e){e.classList.add('in')});return}var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});q.forEach(function(e){io.observe(e)})})();</script>
+<script>document.querySelectorAll('.ctabs button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.ctabs button').forEach(function(x){x.classList.toggle('on',x===b)});document.querySelectorAll('.cp').forEach(function(p){p.classList.toggle('on',p.id===b.dataset.c)});var t=document.querySelector('.ctabs').getBoundingClientRect().top+window.scrollY-90;window.scrollTo({top:Math.min(t,window.scrollY),behavior:'smooth'})})});</script>
+</body></html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
