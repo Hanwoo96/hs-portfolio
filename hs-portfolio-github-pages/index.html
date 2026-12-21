@@ -72,6 +72,10 @@
     .hero .button:focus-visible { outline-color: var(--cream); }
     .feature .button { background: var(--orange); }
     .feature .button:hover { background: #ffc28e; }
+    .feature .btns { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .2rem; }
+    .feature .btns .button { margin-top: 0; }
+    .feature .button.alt { background: var(--mint); }
+    .feature .button.alt:hover { background: #a0f5e7; }
 
     .window { background: var(--cream); color: var(--ink); border: 3px solid var(--edge); box-shadow: 2px 2px var(--cream), 6px 6px #140d27; }
     .window-bar { display: flex; align-items: center; justify-content: space-between; gap: .65rem; background: var(--purple); color: var(--cream); padding: .45rem .85rem; border-bottom: 2px solid var(--edge); font-weight: 800; }
@@ -158,6 +162,26 @@
           <a href="contractor-safety-dashboard.html#dash" target="_blank" rel="noopener noreferrer" aria-label="대시보드의 2027 전략 열기 (새 탭)">
             <img src="assets/contractor-strategy.png" width="850" height="300" alt="2027 전략 3줄. 현장별 대응표, 평가용 서명본 관리, 이행률 지표 추가" loading="lazy">
             <span class="preview-caption">2027 전략 3줄 바로 보기 ↗</span>
+          </a>
+        </figure>
+      </div>
+    </article>
+
+    <article class="feature window wrap benchmark" aria-labelledby="plan-title">
+      <div class="window-bar">안전보건 실무 보고서 · 비식별 처리</div>
+      <div class="feature-body">
+        <div>
+          <h2 id="plan-title">안전보건계획서 — 설계부터 자동 출력까지</h2>
+          <p>26년 실적과 27년 계획을 하나로 잇는 21쪽 보고서입니다. 쪽마다 목적이 다른 계획표·KPI·핵심 실행계획의 구성을 설계하고, 번호와 쪽수까지 자동으로 맞추는 출력 프로그램을 만들었습니다.</p>
+          <div class="btns">
+            <a class="button" href="safety-plan/index.html" target="_blank" rel="noopener noreferrer">결과물 보기 <span aria-hidden="true">↗</span></a>
+            <a class="button alt" href="safety-plan/process.html" target="_blank" rel="noopener noreferrer">기획 과정 보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure class="preview">
+          <a href="safety-plan/index.html" target="_blank" rel="noopener noreferrer" aria-label="안전보건계획서 결과물 열기 (새 탭)">
+            <img src="safety-plan/img/p3_core.png" width="1600" height="1131" alt="안전보건계획서 핵심 실행계획 쪽. 법적사항, 시행시기, 실시자, 주요 점검내용으로 구성되며 수치는 흐림 처리됨" loading="lazy">
+            <span class="preview-caption">핵심 실행계획 4쪽 중 1쪽 (수치는 흐림 처리) ↗</span>
           </a>
         </figure>
       </div>
